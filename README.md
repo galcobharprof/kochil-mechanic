@@ -66,4 +66,3 @@ Add the following items to your `ox_inventory/data/items.lua`:
 
 ## 🛠️ Credits
 Created by **Kochill Project**.
-Specializing in Premium FiveM Solutions.
